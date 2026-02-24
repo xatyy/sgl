@@ -66,3 +66,28 @@ a {
   background-color: var(--orange);
   color: var(--black);
 }
+
+@media (max-width: 1024px) {
+  nav {
+    padding: 0 3rem;
+  }
+
+  .externalMenu {
+    margin: 0 0.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  nav {
+    padding: 0 1rem;
+  }
+
+  .localMenu {
+    display: none;
+  }
+
+  .externalMenu {
+    margin: 0;
+    gap: 0.5rem;
+  }
+}
